@@ -1,0 +1,10 @@
+<div class="scraper-admin">
+	<h2>Scraper Steuerung</h2>
+	<button mat-raised-button color="primary" (click)="triggerScraper()">Scraper jetzt ausführen</button>
+	<div style="margin-top: 2em;">
+		<label for="nextRun">Nächster Scrape-Zeitpunkt:</label>
+		<input id="nextRun" type="datetime-local" [(ngModel)]="nextRun" />
+		<button mat-stroked-button color="accent" (click)="setNextRun()">Speichern</button>
+	</div>
+	<div *ngIf="status" style="margin-top: 1em; color: green;">{{ status }}</div>
+</div>
